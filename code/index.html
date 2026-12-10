@@ -140,7 +140,10 @@ body {
   color: var(--muted);
   letter-spacing: 0.04em;
   font-variant-numeric: tabular-nums;
+  text-decoration: none;
+  transition: color 200ms var(--ease);
 }
+a.nav-meta:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 
 /* ── Hero ────────────────────────────────────── */
 
@@ -277,7 +280,7 @@ main {
 <nav class="site-nav" aria-label="Main">
   <div class="site-nav-inner">
     <a class="nav-logo" href="/">archmatter</a>
-    <span class="nav-meta">Early access</span>
+    <a class="nav-meta" href="https://app.archmatter.io">Early access</a>
   </div>
 </nav>
 
